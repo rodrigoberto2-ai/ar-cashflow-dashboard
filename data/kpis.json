@@ -1,0 +1,356 @@
+{
+  "headline": {
+    "dso_current": 58.2,
+    "dso_prev": 58.8,
+    "overdue_pct_current": 31.2,
+    "total_open_eur": 918991.0,
+    "total_overdue_eur": 286796.0,
+    "total_collected_ytd_eur": 3326281.0,
+    "as_of": "2026-07-16"
+  },
+  "dso_trend": [
+    {
+      "month": "2024-07",
+      "dso": 86.7
+    },
+    {
+      "month": "2024-08",
+      "dso": 72.3
+    },
+    {
+      "month": "2024-09",
+      "dso": 60.8
+    },
+    {
+      "month": "2024-10",
+      "dso": 59.5
+    },
+    {
+      "month": "2024-11",
+      "dso": 54.0
+    },
+    {
+      "month": "2024-12",
+      "dso": 42.0
+    },
+    {
+      "month": "2025-01",
+      "dso": 45.1
+    },
+    {
+      "month": "2025-02",
+      "dso": 54.1
+    },
+    {
+      "month": "2025-03",
+      "dso": 58.0
+    },
+    {
+      "month": "2025-04",
+      "dso": 56.1
+    },
+    {
+      "month": "2025-05",
+      "dso": 53.8
+    },
+    {
+      "month": "2025-06",
+      "dso": 46.4
+    },
+    {
+      "month": "2025-07",
+      "dso": 53.7
+    },
+    {
+      "month": "2025-08",
+      "dso": 55.9
+    },
+    {
+      "month": "2025-09",
+      "dso": 61.2
+    },
+    {
+      "month": "2025-10",
+      "dso": 67.5
+    },
+    {
+      "month": "2025-11",
+      "dso": 57.1
+    },
+    {
+      "month": "2025-12",
+      "dso": 59.3
+    },
+    {
+      "month": "2026-01",
+      "dso": 55.7
+    },
+    {
+      "month": "2026-02",
+      "dso": 56.9
+    },
+    {
+      "month": "2026-03",
+      "dso": 59.0
+    },
+    {
+      "month": "2026-04",
+      "dso": 58.8
+    },
+    {
+      "month": "2026-05",
+      "dso": 59.6
+    },
+    {
+      "month": "2026-06",
+      "dso": 64.8
+    },
+    {
+      "month": "2026-07",
+      "dso": 58.2
+    }
+  ],
+  "cash_flow": [
+    {
+      "month": "2024-07",
+      "invoiced": 346624.0,
+      "collected": 12824.0
+    },
+    {
+      "month": "2024-08",
+      "invoiced": 357572.0,
+      "collected": 125588.0
+    },
+    {
+      "month": "2024-09",
+      "invoiced": 563870.0,
+      "collected": 289078.0
+    },
+    {
+      "month": "2024-10",
+      "invoiced": 563296.0,
+      "collected": 436092.0
+    },
+    {
+      "month": "2024-11",
+      "invoiced": 593296.0,
+      "collected": 543256.0
+    },
+    {
+      "month": "2024-12",
+      "invoiced": 443881.0,
+      "collected": 731268.0
+    },
+    {
+      "month": "2025-01",
+      "invoiced": 346791.0,
+      "collected": 420752.0
+    },
+    {
+      "month": "2025-02",
+      "invoiced": 381893.0,
+      "collected": 332993.0
+    },
+    {
+      "month": "2025-03",
+      "invoiced": 472278.0,
+      "collected": 404034.0
+    },
+    {
+      "month": "2025-04",
+      "invoiced": 500411.0,
+      "collected": 430379.0
+    },
+    {
+      "month": "2025-05",
+      "invoiced": 493018.0,
+      "collected": 460646.0
+    },
+    {
+      "month": "2025-06",
+      "invoiced": 333477.0,
+      "collected": 525436.0
+    },
+    {
+      "month": "2025-07",
+      "invoiced": 418789.0,
+      "collected": 376439.0
+    },
+    {
+      "month": "2025-08",
+      "invoiced": 356303.0,
+      "collected": 393596.0
+    },
+    {
+      "month": "2025-09",
+      "invoiced": 647490.0,
+      "collected": 376506.0
+    },
+    {
+      "month": "2025-10",
+      "invoiced": 686296.0,
+      "collected": 423186.0
+    },
+    {
+      "month": "2025-11",
+      "invoiced": 590344.0,
+      "collected": 598685.0
+    },
+    {
+      "month": "2025-12",
+      "invoiced": 469775.0,
+      "collected": 534809.0
+    },
+    {
+      "month": "2026-01",
+      "invoiced": 442710.0,
+      "collected": 724730.0
+    },
+    {
+      "month": "2026-02",
+      "invoiced": 389582.0,
+      "collected": 434488.0
+    },
+    {
+      "month": "2026-03",
+      "invoiced": 588232.0,
+      "collected": 479501.0
+    },
+    {
+      "month": "2026-04",
+      "invoiced": 498563.0,
+      "collected": 466239.0
+    },
+    {
+      "month": "2026-05",
+      "invoiced": 568339.0,
+      "collected": 498321.0
+    },
+    {
+      "month": "2026-06",
+      "invoiced": 608010.0,
+      "collected": 445005.0
+    },
+    {
+      "month": "2026-07",
+      "invoiced": 0.0,
+      "collected": 277996.0
+    }
+  ],
+  "aging": [
+    {
+      "bucket": "Em dia",
+      "amount": 632195.0,
+      "count": 44
+    },
+    {
+      "bucket": "1-30 dias",
+      "amount": 79684.0,
+      "count": 5
+    },
+    {
+      "bucket": "31-60 dias",
+      "amount": 5355.0,
+      "count": 2
+    },
+    {
+      "bucket": "60+ dias",
+      "amount": 201757.0,
+      "count": 30
+    }
+  ],
+  "by_segment": [
+    {
+      "segment": "Enterprise",
+      "invoiced": 7495472.0,
+      "overdue_pct": 2.0
+    },
+    {
+      "segment": "PYME",
+      "invoiced": 3667455.0,
+      "overdue_pct": 3.2
+    },
+    {
+      "segment": "Startup",
+      "invoiced": 497912.0,
+      "overdue_pct": 4.0
+    }
+  ],
+  "by_country": [
+    {
+      "country": "España",
+      "invoiced": 6477628.0,
+      "overdue_pct": 2.8
+    },
+    {
+      "country": "Portugal",
+      "invoiced": 2352048.0,
+      "overdue_pct": 2.9
+    },
+    {
+      "country": "Italia",
+      "invoiced": 1113521.0,
+      "overdue_pct": 2.4
+    },
+    {
+      "country": "Alemania",
+      "invoiced": 1000036.0,
+      "overdue_pct": 1.3
+    },
+    {
+      "country": "Francia",
+      "invoiced": 717606.0,
+      "overdue_pct": 0.0
+    }
+  ],
+  "top_overdue_clients": [
+    {
+      "client_name": "Digital Logística 034",
+      "segment": "Enterprise",
+      "country": "Portugal",
+      "overdue_amount": 32394.0
+    },
+    {
+      "client_name": "Meridian Servicios 013",
+      "segment": "Enterprise",
+      "country": "España",
+      "overdue_amount": 28496.0
+    },
+    {
+      "client_name": "Vértice Tech 014",
+      "segment": "PYME",
+      "country": "España",
+      "overdue_amount": 21781.0
+    },
+    {
+      "client_name": "Meridian Consulting 039",
+      "segment": "Enterprise",
+      "country": "España",
+      "overdue_amount": 19779.0
+    },
+    {
+      "client_name": "Vértice Salud 018",
+      "segment": "Enterprise",
+      "country": "Italia",
+      "overdue_amount": 19613.0
+    },
+    {
+      "client_name": "Nova Alimentaria 054",
+      "segment": "Enterprise",
+      "country": "España",
+      "overdue_amount": 19149.0
+    },
+    {
+      "client_name": "Sur Salud 007",
+      "segment": "Enterprise",
+      "country": "España",
+      "overdue_amount": 14554.0
+    },
+    {
+      "client_name": "Central Distribución 044",
+      "segment": "PYME",
+      "country": "España",
+      "overdue_amount": 14132.0
+    }
+  ]
+}
