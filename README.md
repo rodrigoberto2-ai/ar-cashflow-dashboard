@@ -4,7 +4,7 @@ Dashboard de acompanhamento financeiro (Accounts Receivable / Cash Flow) constru
 como projeto de portfólio, aplicando 6+ anos de experiência em análise financeira e
 BI a um caso B2B com operação em Espanha e Europa (ES, PT, FR, DE, IT).
 
-**[Ver demo ao vivo](#)** _(link após deploy)_
+**[Ver demo ao vivo →](https://ar-cashflow-dashboard.vercel.app)**
 
 ## O que o dashboard responde
 
