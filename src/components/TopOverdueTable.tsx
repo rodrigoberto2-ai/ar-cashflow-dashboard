@@ -7,7 +7,7 @@ export default function TopOverdueTable({ data }: { data: OverdueClient[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        Top clientes com maior valor vencido
+        Top clientes con mayor valor vencido
       </h3>
       <table className="tabular-nums mt-4 w-full text-sm">
         <thead>

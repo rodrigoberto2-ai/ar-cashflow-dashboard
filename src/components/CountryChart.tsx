@@ -12,7 +12,7 @@ export default function CountryChart({ data }: { data: CountryRow[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        Faturação por país (mercado)
+        Facturación por país (mercado)
       </h3>
       <div className="mt-4 h-56">
         <ResponsiveContainer width="100%" height="100%">

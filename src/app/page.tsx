@@ -15,38 +15,38 @@ export default function Home() {
     <main className="mx-auto max-w-6xl px-6 py-10">
       <header className="mb-8">
         <p className="text-sm font-medium" style={{ color: "var(--series-1)" }}>
-          Projeto de portfólio · Analista de Datos
+          Proyecto de portfolio · Analista de Datos
         </p>
         <h1 className="mt-1 text-2xl font-semibold" style={{ color: "var(--text-primary)" }}>
-          Contas a Receber &amp; Cash Flow — Analytics
+          Cuentas por Cobrar &amp; Cash Flow — Analytics
         </h1>
         <p className="mt-2 max-w-3xl text-sm" style={{ color: "var(--text-secondary)" }}>
-          Dashboard de acompanhamento de DSO, aging e risco de incumprimento para uma
-          operação B2B em Espanha e Europa (dataset sintético, modelado a partir de
-          cenários reais de gestão financeira). Dados a{" "}
-          {new Date(headline.as_of).toLocaleDateString("pt-PT")}.
+          Dashboard de seguimiento de DSO, aging y riesgo de impago para una
+          operación B2B en España y Europa (dataset sintético, modelado a partir de
+          escenarios reales de gestión financiera). Datos a{" "}
+          {new Date(headline.as_of).toLocaleDateString("es-ES")}.
         </p>
       </header>
 
       <section className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <StatTile
-          label="DSO atual"
-          value={`${headline.dso_current} dias`}
+          label="DSO actual"
+          value={`${headline.dso_current} días`}
           delta={{
-            text: `${dsoDelta > 0 ? "+" : ""}${dsoDelta.toFixed(1)} dias vs. trimestre anterior`,
+            text: `${dsoDelta > 0 ? "+" : ""}${dsoDelta.toFixed(1)} días vs. trimestre anterior`,
             tone: dsoDelta > 0 ? "critical" : "good",
           }}
         />
         <StatTile
-          label="% faturas vencidas (em aberto)"
+          label="% facturas vencidas (pendientes)"
           value={`${headline.overdue_pct_current}%`}
-          delta={{ text: "do total em aberto", tone: "neutral" }}
+          delta={{ text: "del total pendiente", tone: "neutral" }}
         />
-        <StatTile label="Total em aberto" value={formatEUR(headline.total_open_eur)} />
+        <StatTile label="Total pendiente" value={formatEUR(headline.total_open_eur)} />
         <StatTile
-          label="Vencido (risco de incumprimento)"
+          label="Vencido (riesgo de impago)"
           value={formatEUR(headline.total_overdue_eur)}
-          delta={{ text: "requer ação de cobrança", tone: "critical" }}
+          delta={{ text: "requiere acción de cobro", tone: "critical" }}
         />
       </section>
 
@@ -66,15 +66,15 @@ export default function Home() {
       </section>
 
       <footer className="mt-10 text-xs" style={{ color: "var(--text-muted)" }}>
-        Dataset sintético gerado para fins de portfólio — metodologia de DSO, aging e
-        segmentação de risco espelha processos reais de gestão de contas a receber.
-        Construído com Next.js, TypeScript e Recharts.{" "}
+        Dataset sintético generado con fines de portfolio — la metodología de DSO, aging y
+        segmentación de riesgo refleja procesos reales de gestión de cuentas por cobrar.
+        Construido con Next.js, TypeScript y Recharts.{" "}
         <a
           href="https://github.com/rodrigoberto2-ai"
           className="underline"
           style={{ color: "var(--series-1)" }}
         >
-          Ver código no GitHub
+          Ver código en GitHub
         </a>
       </footer>
     </main>

@@ -1,49 +1,49 @@
 # AR & Cash Flow Analytics Dashboard
 
-Dashboard de acompanhamento financeiro (Accounts Receivable / Cash Flow) construído
-como projeto de portfólio, aplicando 6+ anos de experiência em análise financeira e
-BI a um caso B2B com operação em Espanha e Europa (ES, PT, FR, DE, IT).
+Dashboard de seguimiento financiero (Accounts Receivable / Cash Flow) construido
+como proyecto de portfolio, aplicando 6+ años de experiencia en análisis financiero y
+BI a un caso B2B con operación en España y Europa (ES, PT, FR, DE, IT).
 
-**[Ver demo ao vivo →](https://ar-cashflow-dashboard.vercel.app)**
+**[Ver demo en vivo →](https://ar-cashflow-dashboard.vercel.app)**
 
-## O que o dashboard responde
+## Qué responde el dashboard
 
-- **DSO (Days Sales Outstanding)** — está a demorar mais ou menos tempo a cobrar?
-- **Aging** — quanto do valor em aberto está em risco (por faixa de atraso)?
-- **Cash flow** — faturado vs. efetivamente cobrado, mês a mês
-- **Risco por segmento e país** — onde concentrar esforço de cobrança?
-- **Top devedores** — quem priorizar na negociação de pagamento
+- **DSO (Days Sales Outstanding)** — ¿se está tardando más o menos en cobrar?
+- **Aging** — ¿cuánto del valor pendiente está en riesgo (por tramo de retraso)?
+- **Cash flow** — facturado vs. efectivamente cobrado, mes a mes
+- **Riesgo por segmento y país** — ¿dónde concentrar el esfuerzo de cobro?
+- **Top deudores** — a quién priorizar en la negociación de pago
 
 ## Stack
 
 - Next.js 15 (App Router) + TypeScript
-- Recharts para visualização
+- Recharts para visualización
 - Tailwind CSS v4
-- Dados pré-processados em Python (ETL) → JSON estático consumido pelo front-end
+- Datos preprocesados en Python (ETL) → JSON estático consumido por el front-end
 
-## Dados
+## Datos
 
-O dataset (`data/clients.csv`, `data/invoices.csv`) é **sintético**, gerado para
-espelhar um cenário realista de gestão de contas a receber — segmentação de
-clientes (Enterprise/PYME/Startup), prazos de pagamento negociados, sazonalidade
-e comportamento de pagamento (pontual, atrasado, incumprimento) variando por
-perfil de risco. O script `scripts/gen_dataset.py` gera os CSVs; `scripts/compute_kpis.py`
-calcula os KPIs (DSO, aging, cash flow mensal) e produz `data/kpis.json`.
+El dataset (`data/clients.csv`, `data/invoices.csv`) es **sintético**, generado para
+reflejar un escenario realista de gestión de cuentas por cobrar — segmentación de
+clientes (Enterprise/PYME/Startup), plazos de pago negociados, estacionalidad
+y comportamiento de pago (puntual, tardío, impago) variando según
+el perfil de riesgo. El script `scripts/gen_dataset.py` genera los CSVs; `scripts/compute_kpis.py`
+calcula los KPIs (DSO, aging, cash flow mensual) y produce `data/kpis.json`.
 
-### Fórmula de DSO usada
+### Fórmula de DSO utilizada
 
 ```
-DSO = (Contas a Receber em aberto no fim do mês ÷ Faturação dos últimos 90 dias) × 90
+DSO = (Cuentas por cobrar pendientes a fin de mes ÷ Facturación de los últimos 90 días) × 90
 ```
 
-## Rodar localmente
+## Ejecutar en local
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Sobre este projeto
+## Sobre este proyecto
 
-Feito por [Rodrigo Pinheiro Berto](https://github.com/rodrigoberto2-ai), Analista de
-Datos em Madrid — Power BI, SQL, Python, AWS.
+Hecho por [Rodrigo Pinheiro Berto](https://github.com/rodrigoberto2-ai), Analista de
+Datos en Madrid — Power BI, SQL, Python, AWS.

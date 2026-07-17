@@ -76,21 +76,21 @@ for mk in all_months:
 
 cash_flow = [{"month": mk, "invoiced": round(monthly[mk]["invoiced"], 0), "collected": round(monthly[mk]["collected"], 0)} for mk in all_months]
 
-# ---------- Aging buckets (situação atual, faturas ainda em aberto) ----------
-buckets = {"Em dia": 0.0, "1-30 dias": 0.0, "31-60 dias": 0.0, "60+ dias": 0.0}
+# ---------- Aging buckets (situación actual, facturas todavía pendientes) ----------
+buckets = {"Al día": 0.0, "1-30 días": 0.0, "31-60 días": 0.0, "60+ días": 0.0}
 bucket_counts = {k: 0 for k in buckets}
 for inv in invoices:
     if inv["payment_date"] is not None:
         continue
     days_overdue = (TODAY - inv["due_date"]).days
     if days_overdue <= 0:
-        b = "Em dia"
+        b = "Al día"
     elif days_overdue <= 30:
-        b = "1-30 dias"
+        b = "1-30 días"
     elif days_overdue <= 60:
-        b = "31-60 dias"
+        b = "31-60 días"
     else:
-        b = "60+ dias"
+        b = "60+ días"
     buckets[b] += inv["amount_eur"]
     bucket_counts[b] += 1
 

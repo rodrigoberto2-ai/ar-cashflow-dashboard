@@ -4,10 +4,10 @@ import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis
 import { AgingBucket, formatEUR } from "@/lib/kpis";
 
 const BUCKET_COLOR: Record<string, string> = {
-  "Em dia": "var(--status-good)",
-  "1-30 dias": "var(--status-warning)",
-  "31-60 dias": "var(--status-serious)",
-  "60+ dias": "var(--status-critical)",
+  "Al día": "var(--status-good)",
+  "1-30 días": "var(--status-warning)",
+  "31-60 días": "var(--status-serious)",
+  "60+ días": "var(--status-critical)",
 };
 
 export default function AgingChart({ data }: { data: AgingBucket[] }) {
@@ -17,7 +17,7 @@ export default function AgingChart({ data }: { data: AgingBucket[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        Aging de contas a receber (faturas em aberto, por atraso)
+        Aging de cuentas por cobrar (facturas pendientes, por retraso)
       </h3>
       <div className="mt-4 h-56">
         <ResponsiveContainer width="100%" height="100%">
@@ -44,8 +44,8 @@ export default function AgingChart({ data }: { data: AgingBucket[] }) {
                 color: "var(--text-primary)",
               }}
               formatter={(value: number, _n, item) => [
-                `${formatEUR(value)} · ${item.payload.count} faturas`,
-                "Valor em aberto",
+                `${formatEUR(value)} · ${item.payload.count} facturas`,
+                "Valor pendiente",
               ]}
             />
             <Bar dataKey="amount" radius={[0, 3, 3, 0]}>

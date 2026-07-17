@@ -69,5 +69,5 @@ export function formatEUR(value: number): string {
 export function formatMonth(month: string): string {
   const [y, m] = month.split("-").map(Number);
   const d = new Date(y, m - 1, 1);
-  return d.toLocaleDateString("pt-PT", { month: "short", year: "2-digit" });
+  return d.toLocaleDateString("es-ES", { month: "short", year: "2-digit" });
 }

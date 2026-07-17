@@ -239,22 +239,22 @@
   ],
   "aging": [
     {
-      "bucket": "Em dia",
+      "bucket": "Al día",
       "amount": 632195.0,
       "count": 44
     },
     {
-      "bucket": "1-30 dias",
+      "bucket": "1-30 días",
       "amount": 79684.0,
       "count": 5
     },
     {
-      "bucket": "31-60 dias",
+      "bucket": "31-60 días",
       "amount": 5355.0,
       "count": 2
     },
     {
-      "bucket": "60+ dias",
+      "bucket": "60+ días",
       "amount": 201757.0,
       "count": 30
     }

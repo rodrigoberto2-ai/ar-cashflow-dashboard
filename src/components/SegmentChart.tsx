@@ -16,7 +16,7 @@ export default function SegmentChart({ data }: { data: SegmentRow[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        Faturação e % vencido por segmento de cliente
+        Facturación y % vencido por segmento de cliente
       </h3>
       <div className="mt-4 h-56">
         <ResponsiveContainer width="100%" height="100%">
@@ -42,7 +42,7 @@ export default function SegmentChart({ data }: { data: SegmentRow[] }) {
               }}
               formatter={(value: number, _n, item) => [
                 `${formatEUR(value)} · ${item.payload.overdue_pct}% vencido`,
-                "Faturado",
+                "Facturado",
               ]}
             />
             <Bar dataKey="invoiced" radius={[3, 3, 0, 0]}>

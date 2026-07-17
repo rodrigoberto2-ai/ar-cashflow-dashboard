@@ -21,7 +21,7 @@ export default function CashFlowChart({ data }: { data: CashFlowPoint[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        Faturado vs. Cobrado — últimos 12 meses
+        Facturado vs. Cobrado — últimos 12 meses
       </h3>
       <div className="mt-4 h-64">
         <ResponsiveContainer width="100%" height="100%">
@@ -48,7 +48,7 @@ export default function CashFlowChart({ data }: { data: CashFlowPoint[] }) {
               formatter={(value: number) => formatEUR(value)}
             />
             <Legend wrapperStyle={{ fontSize: 12, color: "var(--text-secondary)" }} />
-            <Bar dataKey="invoiced" name="Faturado" fill="var(--series-1)" radius={[3, 3, 0, 0]} />
+            <Bar dataKey="invoiced" name="Facturado" fill="var(--series-1)" radius={[3, 3, 0, 0]} />
             <Bar dataKey="collected" name="Cobrado" fill="var(--series-2)" radius={[3, 3, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>

@@ -22,7 +22,7 @@ export default function DsoTrendChart({ data }: { data: DsoPoint[] }) {
       style={{ background: "var(--surface-1)", border: "1px solid var(--border)" }}
     >
       <h3 className="text-sm font-medium" style={{ color: "var(--text-secondary)" }}>
-        DSO (Days Sales Outstanding) — tendência mensal
+        DSO (Days Sales Outstanding) — tendencia mensual
       </h3>
       <div className="mt-4 h-64">
         <ResponsiveContainer width="100%" height="100%">
@@ -38,7 +38,7 @@ export default function DsoTrendChart({ data }: { data: DsoPoint[] }) {
               stroke="var(--baseline)"
               tick={{ fill: "var(--text-muted)", fontSize: 12 }}
               width={40}
-              label={{ value: "dias", angle: -90, position: "insideLeft", fill: "var(--text-muted)", fontSize: 12 }}
+              label={{ value: "días", angle: -90, position: "insideLeft", fill: "var(--text-muted)", fontSize: 12 }}
             />
             <Tooltip
               contentStyle={{
@@ -47,7 +47,7 @@ export default function DsoTrendChart({ data }: { data: DsoPoint[] }) {
                 borderRadius: 8,
                 color: "var(--text-primary)",
               }}
-              formatter={(value: number) => [`${value} dias`, "DSO"]}
+              formatter={(value: number) => [`${value} días`, "DSO"]}
             />
             <Line
               type="monotone"
@@ -61,7 +61,7 @@ export default function DsoTrendChart({ data }: { data: DsoPoint[] }) {
         </ResponsiveContainer>
       </div>
       <p className="mt-2 text-xs" style={{ color: "var(--text-muted)" }}>
-        DSO = (Contas a Receber em aberto no fim do mês ÷ Faturação dos últimos 90 dias) × 90
+        DSO = (Cuentas por cobrar pendientes a fin de mes ÷ Facturación de los últimos 90 días) × 90
       </p>
     </div>
   );
